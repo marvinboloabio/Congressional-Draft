@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Reports - CongressDraft</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+  <a class="navbar-brand" href="#">CongressDraft</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navMain">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navMain">
+    <ul class="navbar-nav mr-auto">
+      <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+      <li class="nav-item"><a class="nav-link" href="forms_doh_dsw.html">DOH / DSWD Forms</a></li>
+      <li class="nav-item"><a class="nav-link" href="other_clients.html">Other Clients</a></li>
+      <li class="nav-item active"><a class="nav-link" href="reports.html">Reports</a></li>
+    </ul>
+
+    <button class="btn btn-outline-danger my-2 my-sm-0" id="btn-logout" type="button">
+      <i class="fas fa-sign-out-alt"></i> Logout
+    </button>
+  </div>
+</nav>
+
+  <div class="container mt-4">
+    <div class="card">
+      <div class="card-header d-flex justify-content-between align-items-center">
+        <h5 class="mb-0">Daily Transactions Report</h5>
+        <div>
+          <input type="date" id="report-date" class="form-control">
+        </div>
+      </div>
+      <div class="card-body">
+        <div id="report-actions" class="mb-3">
+          <button class="btn btn-primary" id="btn-generate-report">Generate</button>
+          <button class="btn btn-outline-secondary" id="btn-print-report">Print</button>
+        </div>
+
+        <div id="report-result">
+          <!-- populated by JS -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>

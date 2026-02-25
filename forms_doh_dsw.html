@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>DOH / DSWD Forms - CongressDraft</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+  <a class="navbar-brand" href="#">CongressDraft</a>
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navMain">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navMain">
+    <ul class="navbar-nav mr-auto">
+      <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+      <li class="nav-item active"><a class="nav-link" href="forms_doh_dsw.html">DOH / DSWD Forms</a></li>
+      <li class="nav-item"><a class="nav-link" href="other_clients.html">Other Clients</a></li>
+      <li class="nav-item"><a class="nav-link" href="reports.html">Reports</a></li>
+    </ul>
+
+    <button class="btn btn-outline-danger my-2 my-sm-0" id="btn-logout" type="button">
+      <i class="fas fa-sign-out-alt"></i> Logout
+    </button>
+  </div>
+</nav>
+
+  <div class="container mt-4">
+    <div class="card">
+      <div class="card-header d-flex justify-content-between align-items-center">
+        <h5 class="mb-0">DOH / DSWD Assistance Form</h5>
+        <div>
+          <button class="btn btn-outline-secondary btn-sm" id="btn-new-form">New</button>
+          <button class="btn btn-outline-primary btn-sm" id="btn-view-list">View List</button>
+        </div>
+      </div>
+      <div class="card-body">
+        <form id="assistance-form">
+          <input type="hidden" name="type" id="form-type" value="DOH">
+
+          <div class="form-row">
+            <div class="form-group col-md-4">
+              <label>Type</label>
+              <select id="select-type" class="form-control">
+                <option value="DOH">DOH - Guarantee Slip</option>
+                <option value="DSWD">DSWD - Referral Slip</option>
+              </select>
+            </div>
+            <div class="form-group col-md-4">
+              <label>Control No.</label>
+              <input type="text" name="control_no" class="form-control" required>
+            </div>
+            <div class="form-group col-md-4">
+              <label>Date</label>
+              <input type="date" name="date" class="form-control" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group col-md-6">
+              <label>Hospital</label>
+              <input type="text" name="hospital" class="form-control">
+            </div>
+            <div class="form-group col-md-6">
+              <label>Patient Name</label>
+              <input type="text" name="patient_name" class="form-control" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group col-md-6">
+              <label>Representative Name</label>
+              <input type="text" name="rep_name" class="form-control">
+            </div>
+            <div class="form-group col-md-6">
+              <label>Contact Number</label>
+              <input type="text" name="contact_number" class="form-control">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Address</label>
+            <input type="text" name="address" class="form-control">
+          </div>
+
+          <div class="form-row align-items-end">
+            <div class="form-group col-md-6">
+              <label>Assistance Provided</label>
+              <input type="text" name="assistance_provided" class="form-control">
+            </div>
+            <div class="form-group col-md-3">
+              <label>Amount (₱)</label>
+              <input type="number" step="0.01" name="amount" class="form-control" required>
+            </div>
+            <div class="form-group col-md-3 text-right">
+              <button class="btn btn-primary" id="btn-submit-assist">Submit & Deduct</button>
+            </div>
+          </div>
+        </form>
+
+        <hr>
+        <h6>Recent Assistance Entries</h6>
+        <div id="assistance-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
